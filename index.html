@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="CLEXO AI - Seu assistente pessoal inteligente">
+  <title>CLEXO AI</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <header>
+      <div class="brand">
+        <div class="brand-icon">C</div>
+        <div>
+          <h1>CLEXO</h1>
+          <span>PERSONAL AI SYSTEM</span>
+        </div>
+      </div>
+      <div class="status">
+        <span class="online-dot"></span>
+        ONLINE
+      </div>
+    </header>
+
+    <main>
+      <section class="core-section">
+        <div class="core-ring ring-one"></div>
+        <div class="core-ring ring-two"></div>
+        <div class="core-ring ring-three"></div>
+
+        <div class="core" id="core">
+          <div class="core-letter">C</div>
+          <div class="core-light"></div>
+        </div>
+
+        <h2 id="statusText">CLEXO ESTÁ PRONTO</h2>
+        <p id="subStatus">Aguardando seu comando...</p>
+      </section>
+
+      <section class="conversation">
+        <div class="section-title">
+          <span>CONVERSA</span>
+          <button id="clearChat">LIMPAR</button>
+        </div>
+
+        <div id="messages" class="messages">
+          <div class="message assistant">
+            <span class="message-author">CLEXO</span>
+            Olá! Sou o CLEXO, seu assistente pessoal.
+            Como posso ajudar?
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="input-area">
+        <input
+          id="userInput"
+          type="text"
+          placeholder="Digite um comando para CLEXO..."
+          autocomplete="off"
+        >
+        <button id="sendButton" aria-label="Enviar">➤</button>
+      </div>
+
+      <button id="micButton" class="mic-button">
+        <span>🎙</span>
+        FALAR COM CLEXO
+      </button>
+
+      <p class="footer-info">CLEXO AI • VERSÃO 1.0 • MODO DEMONSTRAÇÃO</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
