@@ -1,0 +1,288 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #050b14;
+  color: #e9f7ff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 600px;
+  min-height: 100vh;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 22px 18px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #16324a;
+  padding-bottom: 18px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #27baff;
+  color: #42c9ff;
+  border-radius: 13px;
+  font-size: 25px;
+  font-weight: bold;
+  box-shadow: 0 0 18px #159bd844;
+}
+
+h1 {
+  letter-spacing: 4px;
+  font-size: 22px;
+}
+
+.brand span {
+  color: #6c94ae;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.status {
+  color: #5fe8b1;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.online-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #5fe8b1;
+  border-radius: 50%;
+  margin-right: 5px;
+  box-shadow: 0 0 10px #5fe8b1;
+}
+
+main {
+  flex: 1;
+}
+
+.core-section {
+  height: 330px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.core {
+  width: 125px;
+  height: 125px;
+  border: 2px solid #39baff;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  position: relative;
+  background: radial-gradient(circle, #164f78, #071626 70%);
+  box-shadow: 0 0 35px #168bda88,
+              inset 0 0 25px #20baff55;
+  z-index: 2;
+  animation: pulse 3s infinite;
+}
+
+.core-letter {
+  font-size: 65px;
+  font-weight: bold;
+  color: #8ce5ff;
+  text-shadow: 0 0 25px #28baff;
+}
+
+.core-light {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 15px #44caff;
+}
+
+.core-ring {
+  position: absolute;
+  border: 1px solid #168dca66;
+  border-radius: 50%;
+  width: 180px;
+  height: 180px;
+}
+
+.ring-one {
+  animation: rotate 12s linear infinite;
+}
+
+.ring-two {
+  width: 225px;
+  height: 225px;
+  border-style: dashed;
+  animation: rotate 18s linear infinite reverse;
+}
+
+.ring-three {
+  width: 270px;
+  height: 270px;
+  border-color: #168dca33;
+}
+
+.core-section h2 {
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-top: 35px;
+  color: #58caff;
+}
+
+.core-section p {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #7896ad;
+}
+
+.conversation {
+  border: 1px solid #16324a;
+  background: #091523;
+  border-radius: 15px;
+  padding: 14px;
+  min-height: 180px;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  color: #65cfff;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.section-title button {
+  background: transparent;
+  border: 0;
+  color: #7795ad;
+  font-size: 10px;
+}
+
+.messages {
+  max-height: 230px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.message {
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.assistant {
+  background: #102b40;
+  border-left: 2px solid #26baff;
+}
+
+.user {
+  background: #123d4f;
+  border-left: 2px solid #54dfc0;
+}
+
+.message-author {
+  display: block;
+  font-size: 9px;
+  color: #64caff;
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+}
+
+footer {
+  margin-top: 20px;
+}
+
+.input-area {
+  display: flex;
+  gap: 8px;
+}
+
+.input-area input {
+  flex: 1;
+  min-width: 0;
+  background: #0b1c2c;
+  border: 1px solid #1c4967;
+  border-radius: 12px;
+  padding: 15px;
+  color: white;
+  outline: none;
+  font-size: 13px;
+}
+
+.input-area input:focus {
+  border-color: #38bfff;
+}
+
+.input-area button {
+  width: 50px;
+  border: 0;
+  border-radius: 12px;
+  background: #168ed0;
+  color: white;
+  font-size: 23px;
+}
+
+.mic-button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 15px;
+  border: 1px solid #239bd0;
+  border-radius: 12px;
+  background: #0c2940;
+  color: #68d3ff;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.mic-button:active {
+  background: #174d70;
+}
+
+.footer-info {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #536d82;
+}
+
+@keyframes pulse {
+  50% {
+    box-shadow: 0 0 55px #168bdaaa,
+                inset 0 0 35px #20baff88;
+  }
+}
+
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
